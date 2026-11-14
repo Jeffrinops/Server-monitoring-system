@@ -1,4 +1,5 @@
 # Server Monitoring System (SMS)
+The entire application can be monitored from one page.
 
 A full-stack, enterprise-grade infrastructure and application monitoring platform designed with safety-first, read-only principles. SMS combines Prometheus time-series metrics, Prometheus Blackbox Exporter synthetic availability probing, Node Exporter system telemetry, Grafana visualizations, PostgreSQL metadata and event history, and a modern React administrative dashboard.
 
