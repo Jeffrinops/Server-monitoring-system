@@ -1,0 +1,21 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.dump
+*.backup
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+
+# Generated Prometheus targets
+backend/prometheus/targets/servers.json
+backend/prometheus/targets/applications.json

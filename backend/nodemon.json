@@ -1,0 +1,6 @@
+{
+  "ignore": [
+    "prometheus/targets/**",
+    "node_modules/**"
+  ]
+}
