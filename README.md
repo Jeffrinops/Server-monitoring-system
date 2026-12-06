@@ -1,3 +1,12 @@
+## Contributors
+
+| Name | Role |
+|---|---|
+| Jeffrinops | Project Contributor – Development and Implementation |
+| Aswin1310 | Project Contributor – Development and Implementation |
+
+
+
 # Server Monitoring System (SMS)
 The entire application can be monitored from one page.
 
